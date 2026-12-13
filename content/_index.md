@@ -1,8 +1,8 @@
 ---
-title: Beautiful Hugo
+title: Beautiful Hugo en espanol
 ---
 
-## A Beautiful Hugo Theme
+## A Beautiful Hugo Theme en espanol
 
 [Beautiful Hugo](https://github.com/halogenica/beautifulhugo) is a feature-rich Hugo theme with dark mode, math support, image galleries, code highlighting, and more.
 
